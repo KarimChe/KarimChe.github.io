@@ -1,4 +1,4 @@
-name: Check Google Scholar for new publications
+name: Check OpenAlex for new publications
 
 on:
   schedule:
@@ -22,8 +22,8 @@ jobs:
       - uses: peter-evans/create-pull-request@v6
         with:
           branch: scholar-update
-          title: "New publications found on Google Scholar"
+          title: "New publications found on OpenAlex"
           body: "Review `pending-publications.md`, move the entries you want into `PUBS` in `assets/site.js`, then delete the file and merge."
-          commit-message: "Add pending publications from Google Scholar"
+          commit-message: "Add pending publications from OpenAlex"
           add-paths: pending-publications.md
           delete-branch: true
