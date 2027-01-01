@@ -8,6 +8,8 @@ const SITE = {
 
 // [date, html]
 const NEWS = [
+    ['2026', 'New preprint: <em>Symbolic identification of high-dimensional nonlinear port-Hamiltonian systems on graphs</em> (arXiv:2612.18290).'],
+    ['2026', 'New preprint: <em>Spectral Bias in Linear Port-Hamiltonian System Identification</em> (arXiv:2612.03655).'],
     ['2026', 'The book <a class="text-accent-600 underline" href="https://link.springer.com/book/10.1007/978-981-96-9108-1" target="_blank" rel="noopener"><em>Physics-Based and Data-Driven Modeling for Digital Twins</em></a>, which I co-edited with I. V. Gosea (ICIAM2023 Springer Series, vol. 8), is now published by Springer Nature.'],
     ['2026', 'New preprint: <em>PH-Symb: Sparse symbolic identification of nonlinear port-Hamiltonian systems using Kolmogorov-Arnold networks</em> (arXiv:2611.09334).'],
     ['2026', 'New preprint: <em>PH-KAN: Port-Hamiltonian Kolmogorov-Arnold Network</em> (arXiv:2606.14708).'],
@@ -32,9 +34,13 @@ const EXPERIENCE = [
     ['Apr 2017 – Jun 2017', 'Research Stay', 'TU Berlin, Germany', ['Realization of port-Hamiltonian systems, supervised by Prof. Volker Mehrmann (MATLAB implementation).']]
 ];
 
+// Titles below are already listed under other wording; kept here so the monthly publication check ignores them:
+// Design of a Matlab toolbox and GUI for minimal realizations; Solvents based model reduction of linear systems
 // [year, [title, authors, venue]]
 const PUBS = [
     ['2026', [
+        ['Symbolic identification of high-dimensional nonlinear port-Hamiltonian systems on graphs', 'A El Messaoudi, K Cherifi, Y Le Gorrec, Y Wu', 'arXiv:2612.18290 (preprint)'],
+        ['Spectral Bias in Linear Port-Hamiltonian System Identification', 'A El Messaoudi, K Cherifi, Y Le Gorrec, Y Wu', 'arXiv:2612.03655 (preprint)'],
         ['PH-Symb: Sparse symbolic identification of nonlinear port-Hamiltonian systems using Kolmogorov-Arnold networks', 'A El Messaoudi, K Cherifi, Y Le Gorrec, Y Wu', 'arXiv:2611.09334 (preprint)'],
         ['Computing the nearest scattering passive system', 'K Cherifi, N Gillis, P Sharma', 'Electronic Journal of Linear Algebra 42, 854–873'],
         ['PH-KAN: Port-Hamiltonian Kolmogorov-Arnold Network', 'A El Messaoudi, K Cherifi, Y Le Gorrec, Y Wu', 'arXiv:2606.14708 (preprint)'],
